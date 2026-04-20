@@ -11,4 +11,40 @@ async function getSocialStats() {
         facebook: fbData.fan_count,
         instagram: igData.followers_count
     };
-}
+}<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body { 
+            background: #050505; 
+            color: #00ff41; /* Matrix Green or try #ff0055 for Neon Pink */
+            font-family: 'Courier New', Courier, monospace;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            overflow: hidden;
+        }
+        .ticker-box {
+            border: 2px solid #00ff41;
+            padding: 40px;
+            box-shadow: 0 0 20px #00ff41;
+            text-align: center;
+        }
+        .platform { font-size: 1.5rem; letter-spacing: 5px; text-transform: uppercase; opacity: 0.7; }
+        .count { font-size: 8rem; font-weight: bold; margin: 10px 0; text-shadow: 0 0 10px #00ff41; }
+    </style>
+</head>
+<body>
+    <div class="ticker-box">
+        <div class="platform">Instagram</div>
+        <div class="count" id="ig-count">12,840</div>
+        <div class="platform" style="margin-top: 20px;">Facebook</div>
+        <div id="fb-count" class="count" style="font-size: 4rem;">5,201</div>
+    </div>
+</body>
+</html>
+setTimeout(function(){
+   location.reload();
+}, 900000); // 900,000 milliseconds = 15 minutes

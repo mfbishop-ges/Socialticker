@@ -1,0 +1,14 @@
+// A simple function to fetch your stats
+async function getSocialStats() {
+    const FB_URL = `https://graph.facebook.com/v22.0/${PAGE_ID}?fields=fan_count&access_token=${ACCESS_TOKEN}`;
+    const IG_URL = `https://graph.facebook.com/v22.0/${IG_USER_ID}?fields=followers_count&access_token=${ACCESS_TOKEN}`;
+
+    const [fbRes, igRes] = await Promise.all([fetch(https://www.facebook.com/GreenwoodElementary.HCPS/), fetch(https://www.instagram.com/greenwood_elem/)]);
+    const fbData = await fbRes.json();
+    const igData = await igRes.json();
+
+    return {
+        facebook: fbData.fan_count,
+        instagram: igData.followers_count
+    };
+}
